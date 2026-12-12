@@ -1,3 +1,13 @@
+## [2.0.27](https://github.com/AndreaBrighi/conventional-commit-strategy-for-git-sensitive-semantic-versioning-gradle-plugin/compare/2.0.26...2.0.27) (2026-12-12)
+
+### Dependency updates
+
+* **core-deps:** update gradle to v9.9.4 ([#599](https://github.com/AndreaBrighi/conventional-commit-strategy-for-git-sensitive-semantic-versioning-gradle-plugin/issues/599)) ([8cb5273](https://github.com/AndreaBrighi/conventional-commit-strategy-for-git-sensitive-semantic-versioning-gradle-plugin/commit/8cb527364fecf3dc15f0dbe063fe1871c820da89))
+* **deps:** update dependency io.github.andreabrighi:conventional-commit-strategy-for-git-sensitive-semantic-versioning-gradle-plugin to v2.0.26 ([#594](https://github.com/AndreaBrighi/conventional-commit-strategy-for-git-sensitive-semantic-versioning-gradle-plugin/issues/594)) ([4804da7](https://github.com/AndreaBrighi/conventional-commit-strategy-for-git-sensitive-semantic-versioning-gradle-plugin/commit/4804da7147b4b12394948fe9e4cc204f10fed86f))
+* **deps:** update gitsemver to v7.3.7 ([#595](https://github.com/AndreaBrighi/conventional-commit-strategy-for-git-sensitive-semantic-versioning-gradle-plugin/issues/595)) ([7c77ec6](https://github.com/AndreaBrighi/conventional-commit-strategy-for-git-sensitive-semantic-versioning-gradle-plugin/commit/7c77ec6f53fdf67c04e606a9372bbcdc0be62f3d))
+* **deps:** update node.js to 26.14 ([#598](https://github.com/AndreaBrighi/conventional-commit-strategy-for-git-sensitive-semantic-versioning-gradle-plugin/issues/598)) ([cd9a44e](https://github.com/AndreaBrighi/conventional-commit-strategy-for-git-sensitive-semantic-versioning-gradle-plugin/commit/cd9a44e2f05f3592488e52c837563d55429f1047))
+* **deps:** update plugin publishoncentral to v9.3.4 ([#596](https://github.com/AndreaBrighi/conventional-commit-strategy-for-git-sensitive-semantic-versioning-gradle-plugin/issues/596)) ([bdfc886](https://github.com/AndreaBrighi/conventional-commit-strategy-for-git-sensitive-semantic-versioning-gradle-plugin/commit/bdfc8863901e78457cee4bb9ad532b41ac2ceaa1))
+
 ## [2.0.26](https://github.com/AndreaBrighi/conventional-commit-strategy-for-git-sensitive-semantic-versioning-gradle-plugin/compare/2.0.25...2.0.26) (2026-11-28)
 
 ### Dependency updates
