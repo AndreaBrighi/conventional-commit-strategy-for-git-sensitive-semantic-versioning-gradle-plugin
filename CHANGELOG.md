@@ -1,3 +1,18 @@
+## [2.0.28](https://github.com/AndreaBrighi/conventional-commit-strategy-for-git-sensitive-semantic-versioning-gradle-plugin/compare/2.0.27...2.0.28) (2026-12-19)
+
+### Dependency updates
+
+* **deps:** update dependency io.github.andreabrighi:conventional-commit-strategy-for-git-sensitive-semantic-versioning-gradle-plugin to v2.0.27 ([#604](https://github.com/AndreaBrighi/conventional-commit-strategy-for-git-sensitive-semantic-versioning-gradle-plugin/issues/604)) ([237f253](https://github.com/AndreaBrighi/conventional-commit-strategy-for-git-sensitive-semantic-versioning-gradle-plugin/commit/237f253e8c2467a285a02d432c2515f21a68d991))
+* **deps:** update gitsemver to v7.3.9 ([#605](https://github.com/AndreaBrighi/conventional-commit-strategy-for-git-sensitive-semantic-versioning-gradle-plugin/issues/605)) ([fd815bb](https://github.com/AndreaBrighi/conventional-commit-strategy-for-git-sensitive-semantic-versioning-gradle-plugin/commit/fd815bb81539fc3dca9ecf8823db6ca23c1410ce))
+* **deps:** update node.js to 26.15 ([#603](https://github.com/AndreaBrighi/conventional-commit-strategy-for-git-sensitive-semantic-versioning-gradle-plugin/issues/603)) ([8203dd3](https://github.com/AndreaBrighi/conventional-commit-strategy-for-git-sensitive-semantic-versioning-gradle-plugin/commit/8203dd32dc2ca4f1ee14653ea5ac6d5ded11733e))
+* **deps:** update plugin com.gradle.develocity to v4.6.2 ([#600](https://github.com/AndreaBrighi/conventional-commit-strategy-for-git-sensitive-semantic-versioning-gradle-plugin/issues/600)) ([7f242bf](https://github.com/AndreaBrighi/conventional-commit-strategy-for-git-sensitive-semantic-versioning-gradle-plugin/commit/7f242bf54458db1c70516b69069e84a6ccf4efc8))
+* **deps:** update plugin multijvmtesting to v4.5.16 ([#601](https://github.com/AndreaBrighi/conventional-commit-strategy-for-git-sensitive-semantic-versioning-gradle-plugin/issues/601)) ([28df563](https://github.com/AndreaBrighi/conventional-commit-strategy-for-git-sensitive-semantic-versioning-gradle-plugin/commit/28df56389f6cab64d377057bfd5352df3cfe2472))
+* **deps:** update plugin publishoncentral to v9.3.6 ([#602](https://github.com/AndreaBrighi/conventional-commit-strategy-for-git-sensitive-semantic-versioning-gradle-plugin/issues/602)) ([8169aa2](https://github.com/AndreaBrighi/conventional-commit-strategy-for-git-sensitive-semantic-versioning-gradle-plugin/commit/8169aa2713c826788a7ce0da155d4743367bf316))
+
+### Documentation
+
+* **deps:** update dependency org.jetbrains.dokka to v2.3.1 ([#606](https://github.com/AndreaBrighi/conventional-commit-strategy-for-git-sensitive-semantic-versioning-gradle-plugin/issues/606)) ([4252b09](https://github.com/AndreaBrighi/conventional-commit-strategy-for-git-sensitive-semantic-versioning-gradle-plugin/commit/4252b0912eba4e1c5642bacf6b232603cd6a03d6))
+
 ## [2.0.27](https://github.com/AndreaBrighi/conventional-commit-strategy-for-git-sensitive-semantic-versioning-gradle-plugin/compare/2.0.26...2.0.27) (2026-12-12)
 
 ### Dependency updates
